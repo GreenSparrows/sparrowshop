@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9F0E0"/><stop offset="1" stop-color="#E9D5B1"/></linearGradient><radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3b2a1a" stop-opacity=".28"/><stop offset="1" stop-color="#3b2a1a" stop-opacity="0"/></radialGradient><linearGradient id="v1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F3E6CF"/><stop offset="1" stop-color="#D9C29A"/></linearGradient><linearGradient id="v2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9A066"/><stop offset="1" stop-color="#B95F24"/></linearGradient><linearGradient id="v3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9DCCB"/><stop offset="1" stop-color="#8FB19A"/></linearGradient></defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<circle cx="300" cy="290" r="215" fill="#fff" opacity=".38"/>
+<circle cx="470" cy="120" r="60" fill="#fff" opacity=".22"/>
+<ellipse cx="300" cy="505" rx="160" ry="16" fill="url(#sh)"/>
+<path d="M285 230 Q270 140 250 70" stroke="#8A6A45" stroke-width="3" fill="none"/><ellipse cx="250" cy="70" rx="9" ry="16" fill="#C9A26B" transform="rotate(-30 250 70)"/><path d="M285 230 Q284 132 272 84" stroke="#8A6A45" stroke-width="3" fill="none"/><ellipse cx="272" cy="84" rx="9" ry="16" fill="#C9A26B" transform="rotate(-10 272 84)"/><path d="M285 230 Q298 124 294 98" stroke="#8A6A45" stroke-width="3" fill="none"/><ellipse cx="294" cy="98" rx="9" ry="16" fill="#C9A26B" transform="rotate(10 294 98)"/><path d="M285 230 Q312 116 316 112" stroke="#8A6A45" stroke-width="3" fill="none"/><ellipse cx="316" cy="112" rx="9" ry="16" fill="#C9A26B" transform="rotate(30 316 112)"/>
+<path d="M270 230 H300 V265 Q352 300 352 400 Q352 505 285 505 Q218 505 218 400 Q218 300 270 265 Z" fill="url(#v1)"/>
+<ellipse cx="285" cy="230" rx="15" ry="5" fill="#BFA67A"/>
+<path d="M362 360 Q362 330 395 330 H405 Q438 330 438 360 Q470 400 455 470 Q445 505 400 505 Q355 505 345 470 Q330 400 362 360 Z" fill="url(#v2)"/>
+<ellipse cx="400" cy="332" rx="34" ry="7" fill="#8E4A1C"/>
+<path d="M150 420 Q150 380 190 380 Q230 380 230 420 Q240 505 190 505 Q140 505 150 420 Z" fill="url(#v3)"/>
+<ellipse cx="190" cy="381" rx="20" ry="5" fill="#6E907A"/>
+<rect x="232" y="300" width="9" height="150" rx="4.5" fill="#fff" opacity="0.35"/><rect x="352" y="380" width="8" height="90" rx="4.0" fill="#fff" opacity="0.3"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2EBF6"/><stop offset="1" stop-color="#D8C9E4"/></linearGradient><radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3b2a1a" stop-opacity=".28"/><stop offset="1" stop-color="#3b2a1a" stop-opacity="0"/></radialGradient><linearGradient id="bj" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE3D2"/></linearGradient><linearGradient id="bl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E59A63"/><stop offset="1" stop-color="#B95F24"/></linearGradient></defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<circle cx="300" cy="290" r="215" fill="#fff" opacity=".38"/>
+<circle cx="470" cy="120" r="60" fill="#fff" opacity=".22"/>
+<ellipse cx="300" cy="505" rx="160" ry="16" fill="url(#sh)"/>
+<g transform="rotate(-14 470 430)"><rect x="380" y="400" width="150" height="40" rx="12" fill="url(#bl)"/></g>
+<rect x="190" y="366" width="220" height="138" rx="26" fill="url(#bj)"/><path d="M205 370 Q215 330 260 340 Q280 300 320 320 Q360 300 380 340 Q410 335 398 372 Z" fill="#FFF8EC"/><path d="M262 338 Q300 350 330 322" stroke="#EADCC6" stroke-width="5" fill="none"/>
+<rect x="232" y="400" width="136" height="84" rx="6" fill="#FBF7EF"/><text x="300.0" y="437.8" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="4" fill="#184E44">AURA</text><text x="300.0" y="463.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="10" letter-spacing="2" fill="#184E44" opacity=".75">BODY BUTTER</text><rect x="202" y="386" width="9" height="100" rx="4.5" fill="#fff" opacity="0.5"/>
+</svg>

@@ -1,0 +1,15 @@
+*.tsbuildinfo
+.env*.local
+.next
+content/*.backup.json
+content/*.tmp
+content/.secret
+content/customers.json
+content/orders.json
+content/store.backup.json
+next-env.d.ts
+node_modules
+out
+content/outbox/
+.vscode/
+sparrowshop/

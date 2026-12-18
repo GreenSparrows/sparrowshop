@@ -1,0 +1,2430 @@
+{
+  "categories": [
+    {
+      "id": "skincare",
+      "label": "Skincare",
+      "image": "/images/products/p01.svg",
+      "tint": "bg-aura-peach",
+      "hidden": false
+    },
+    {
+      "id": "skincare-kits",
+      "label": "Kits & Combos",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "skincare"
+    },
+    {
+      "id": "face-serums",
+      "label": "Face Serums",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "skincare"
+    },
+    {
+      "id": "moisturisers",
+      "label": "Moisturisers",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "skincare"
+    },
+    {
+      "id": "cleansers-toners",
+      "label": "Cleansers & Toners",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "skincare"
+    },
+    {
+      "id": "sunscreen",
+      "label": "Sunscreen",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "skincare"
+    },
+    {
+      "id": "face-mists",
+      "label": "Face Mists",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "skincare"
+    },
+    {
+      "id": "lip-care",
+      "label": "Lip Care",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "skincare"
+    },
+    {
+      "id": "home-decor",
+      "label": "Home Decor",
+      "image": "/images/products/p06.svg",
+      "tint": "bg-aura-sage",
+      "hidden": false
+    },
+    {
+      "id": "lamps-lighting",
+      "label": "Lamps & Lighting",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "home-decor"
+    },
+    {
+      "id": "cushions-covers",
+      "label": "Cushions & Covers",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "home-decor"
+    },
+    {
+      "id": "planters",
+      "label": "Planters",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "home-decor"
+    },
+    {
+      "id": "table-decor",
+      "label": "Table Decor",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "home-decor"
+    },
+    {
+      "id": "clocks",
+      "label": "Clocks",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "home-decor"
+    },
+    {
+      "id": "bags",
+      "label": "Tote & Handbags",
+      "image": "/images/products/p09.svg",
+      "tint": "bg-aura-sand",
+      "hidden": false
+    },
+    {
+      "id": "tote-bags",
+      "label": "Tote Bags",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bags"
+    },
+    {
+      "id": "crossbody-slings",
+      "label": "Crossbody & Slings",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bags"
+    },
+    {
+      "id": "handbags",
+      "label": "Handbags",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bags"
+    },
+    {
+      "id": "backpacks",
+      "label": "Backpacks",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bags"
+    },
+    {
+      "id": "wallets-pouches",
+      "label": "Wallets & Pouches",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bags"
+    },
+    {
+      "id": "apparel",
+      "label": "Dresses & Apparel",
+      "image": "/images/products/p12.svg",
+      "tint": "bg-aura-blush",
+      "hidden": false
+    },
+    {
+      "id": "dresses",
+      "label": "Dresses",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "apparel"
+    },
+    {
+      "id": "kurtas-kurtis",
+      "label": "Kurtas & Kurtis",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "apparel"
+    },
+    {
+      "id": "tops-tees",
+      "label": "Tops & Tees",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "apparel"
+    },
+    {
+      "id": "co-ord-sets",
+      "label": "Co-ord Sets",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "apparel"
+    },
+    {
+      "id": "loungewear",
+      "label": "Loungewear",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "apparel"
+    },
+    {
+      "id": "mats",
+      "label": "Floor Mats & Rugs",
+      "image": "/images/products/p15.svg",
+      "tint": "bg-aura-cream",
+      "hidden": false
+    },
+    {
+      "id": "doormats",
+      "label": "Doormats",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "mats"
+    },
+    {
+      "id": "bath-mats",
+      "label": "Bath Mats",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "mats"
+    },
+    {
+      "id": "yoga-mats",
+      "label": "Yoga Mats",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "mats"
+    },
+    {
+      "id": "rugs-runners",
+      "label": "Rugs & Runners",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "mats"
+    },
+    {
+      "id": "floor-mats",
+      "label": "Floor Mats",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "mats"
+    },
+    {
+      "id": "essentials",
+      "label": "Daily Essentials",
+      "image": "/images/products/p17.svg",
+      "tint": "bg-aura-mint",
+      "hidden": false
+    },
+    {
+      "id": "bottles-tumblers",
+      "label": "Bottles & Tumblers",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "essentials"
+    },
+    {
+      "id": "food-storage",
+      "label": "Food Storage",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "essentials"
+    },
+    {
+      "id": "lunch-boxes",
+      "label": "Lunch Boxes",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "essentials"
+    },
+    {
+      "id": "cleaning",
+      "label": "Cleaning",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "essentials"
+    },
+    {
+      "id": "candles",
+      "label": "Scented Candles",
+      "image": "/images/products/p19.svg",
+      "tint": "bg-aura-apricot",
+      "hidden": false
+    },
+    {
+      "id": "candle-gift-sets",
+      "label": "Candle Gift Sets",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "candles"
+    },
+    {
+      "id": "diffusers",
+      "label": "Reed Diffusers",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "candles"
+    },
+    {
+      "id": "tealights",
+      "label": "Tealights",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "candles"
+    },
+    {
+      "id": "jar-candles",
+      "label": "Jar Candles",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "candles"
+    },
+    {
+      "id": "travel",
+      "label": "Travel Organizers",
+      "image": "/images/products/p20.svg",
+      "tint": "bg-aura-olive",
+      "hidden": false
+    },
+    {
+      "id": "packing-cubes",
+      "label": "Packing Cubes",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "travel"
+    },
+    {
+      "id": "toiletry-kits",
+      "label": "Toiletry Kits",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "travel"
+    },
+    {
+      "id": "passport-holders",
+      "label": "Passport Holders",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "travel"
+    },
+    {
+      "id": "travel-pouches",
+      "label": "Travel Pouches",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "travel"
+    },
+    {
+      "id": "bath-body",
+      "label": "Bath & Body",
+      "image": "/images/products/p21.svg",
+      "tint": "bg-aura-lavender",
+      "hidden": false
+    },
+    {
+      "id": "body-butters-lotions",
+      "label": "Body Butters & Lotions",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bath-body"
+    },
+    {
+      "id": "soaps",
+      "label": "Handmade Soaps",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bath-body"
+    },
+    {
+      "id": "body-wash",
+      "label": "Body Wash",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bath-body"
+    },
+    {
+      "id": "scrubs-salts",
+      "label": "Scrubs & Bath Salts",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bath-body"
+    },
+    {
+      "id": "towels",
+      "label": "Towels",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bath-body"
+    },
+    {
+      "id": "wall-art",
+      "label": "Wall Art & Vases",
+      "image": "/images/products/p05.svg",
+      "tint": "bg-aura-champagne",
+      "hidden": false
+    },
+    {
+      "id": "vases",
+      "label": "Vases",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "wall-art"
+    },
+    {
+      "id": "framed-prints",
+      "label": "Framed Prints",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "wall-art"
+    },
+    {
+      "id": "mirrors",
+      "label": "Mirrors",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "wall-art"
+    },
+    {
+      "id": "wall-hangings",
+      "label": "Wall Hangings",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "wall-art"
+    },
+    {
+      "id": "kitchen-dining",
+      "label": "Kitchen & Dining",
+      "image": "/images/products/p25.svg",
+      "tint": "bg-aura-apricot",
+      "hidden": false
+    },
+    {
+      "id": "mugs-cups",
+      "label": "Mugs & Cups",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "kitchen-dining"
+    },
+    {
+      "id": "serveware",
+      "label": "Serveware",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "kitchen-dining"
+    },
+    {
+      "id": "dinnerware",
+      "label": "Dinnerware",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "kitchen-dining"
+    },
+    {
+      "id": "table-linen",
+      "label": "Table Linen",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "kitchen-dining"
+    },
+    {
+      "id": "bedding",
+      "label": "Bedding & Linen",
+      "image": "/images/products/p27.svg",
+      "tint": "bg-aura-sage",
+      "hidden": false
+    },
+    {
+      "id": "bedsheets",
+      "label": "Bedsheets",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bedding"
+    },
+    {
+      "id": "throws-blankets",
+      "label": "Throws & Blankets",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bedding"
+    },
+    {
+      "id": "pillow-covers",
+      "label": "Pillow Covers",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bedding"
+    },
+    {
+      "id": "comforters",
+      "label": "Comforters",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "bedding"
+    },
+    {
+      "id": "jewellery-accessories",
+      "label": "Jewellery & Accessories",
+      "image": "/images/products/p29.svg",
+      "tint": "bg-aura-blush",
+      "hidden": false
+    },
+    {
+      "id": "earrings",
+      "label": "Earrings",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "jewellery-accessories"
+    },
+    {
+      "id": "necklaces",
+      "label": "Necklaces",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "jewellery-accessories"
+    },
+    {
+      "id": "scarves-stoles",
+      "label": "Scarves & Stoles",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "jewellery-accessories"
+    },
+    {
+      "id": "hair-accessories",
+      "label": "Hair Accessories",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "jewellery-accessories"
+    },
+    {
+      "id": "gifts",
+      "label": "Gifts & Hampers",
+      "image": "/images/products/p31.svg",
+      "tint": "bg-aura-sage",
+      "hidden": false
+    },
+    {
+      "id": "gift-hampers",
+      "label": "Gift Hampers",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "gifts"
+    },
+    {
+      "id": "gift-sets",
+      "label": "Gift Boxes & Sets",
+      "image": "",
+      "tint": "bg-aura-sand",
+      "hidden": false,
+      "parent": "gifts"
+    }
+  ],
+  "products": [
+    {
+      "id": "p01",
+      "title": "AURA Hydrating Vitamin C Face Serum 30ml",
+      "category": "face-serums",
+      "price": 499,
+      "mrp": 699,
+      "rating": 4.8,
+      "reviews": 2412,
+      "image": "/images/products/p01.svg",
+      "gallery": [],
+      "description": "",
+      "details": "AURA Hydrating Vitamin C Face Serum 30ml from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Dermatologist tested",
+        "Fragrance-free and vegan",
+        "Suitable for all skin types",
+        "Made in India"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            {
+              "label": "15 ml"
+            },
+            {
+              "label": "30 ml"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p01--15-ml",
+          "values": [
+            "15 ml"
+          ],
+          "price": 299,
+          "mrp": 449,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p01--30-ml",
+          "values": [
+            "30 ml"
+          ],
+          "price": 499,
+          "mrp": 699,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p02",
+      "title": "AURA Ceramide Barrier Repair Moisturiser 50g",
+      "category": "moisturisers",
+      "price": 549,
+      "mrp": 749,
+      "rating": 4.7,
+      "reviews": 1820,
+      "image": "/images/products/p02.svg",
+      "gallery": [],
+      "description": "",
+      "details": "AURA Ceramide Barrier Repair Moisturiser 50g from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Dermatologist tested",
+        "Fragrance-free and vegan",
+        "Suitable for all skin types",
+        "Made in India"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p03",
+      "title": "Niacinamide 10% Clarifying Toner 150ml",
+      "category": "cleansers-toners",
+      "price": 349,
+      "mrp": 599,
+      "rating": 4.6,
+      "reviews": 980,
+      "image": "/images/products/p03.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Niacinamide 10% Clarifying Toner 150ml from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Dermatologist tested",
+        "Fragrance-free and vegan",
+        "Suitable for all skin types",
+        "Made in India"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p04",
+      "title": "SPF 50 PA++++ Invisible Sunscreen Gel 50ml",
+      "category": "sunscreen",
+      "price": 399,
+      "mrp": 799,
+      "rating": 4.7,
+      "reviews": 3105,
+      "image": "/images/products/p04.svg",
+      "gallery": [],
+      "description": "",
+      "details": "SPF 50 PA++++ Invisible Sunscreen Gel 50ml from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Dermatologist tested",
+        "Fragrance-free and vegan",
+        "Suitable for all skin types",
+        "Made in India"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p05",
+      "title": "Ceramic Matte Flower Vase Set of 3",
+      "category": "vases",
+      "price": 899,
+      "mrp": 1299,
+      "rating": 4.7,
+      "reviews": 640,
+      "image": "/images/products/p05.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Ceramic Matte Flower Vase Set of 3 from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Hand-finished ceramic",
+        "Matte glaze",
+        "Each piece is unique"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p06",
+      "title": "Rattan Pendant Lamp Shade, Natural Weave",
+      "category": "lamps-lighting",
+      "price": 1499,
+      "mrp": 2199,
+      "rating": 4.5,
+      "reviews": 312,
+      "image": "/images/products/p06.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Rattan Pendant Lamp Shade, Natural Weave from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Handcrafted by artisan partners",
+        "Natural, sustainable materials",
+        "Wipe clean with a dry cloth"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p07",
+      "title": "Linen Cushion Cover Set of 2, Sage Green",
+      "category": "cushions-covers",
+      "price": 599,
+      "mrp": 999,
+      "rating": 4.6,
+      "reviews": 774,
+      "image": "/images/products/p07.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Linen Cushion Cover Set of 2, Sage Green from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Handcrafted by artisan partners",
+        "Natural, sustainable materials",
+        "Wipe clean with a dry cloth"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            {
+              "label": "Sage",
+              "hex": "#8FB19A"
+            },
+            {
+              "label": "Oat",
+              "hex": "#D9CBB0"
+            },
+            {
+              "label": "Terracotta",
+              "hex": "#C2632F"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p07--sage",
+          "values": [
+            "Sage"
+          ],
+          "price": 599,
+          "mrp": 999,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p07--oat",
+          "values": [
+            "Oat"
+          ],
+          "price": 599,
+          "mrp": 999,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p07--terracotta",
+          "values": [
+            "Terracotta"
+          ],
+          "price": 599,
+          "mrp": 999,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p08",
+      "title": "Abstract Botanical Framed Print, A3",
+      "category": "framed-prints",
+      "price": 749,
+      "mrp": 1199,
+      "rating": 4.4,
+      "reviews": 205,
+      "image": "/images/products/p08.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Abstract Botanical Framed Print, A3 from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Hand-finished ceramic",
+        "Matte glaze",
+        "Each piece is unique"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p09",
+      "title": "Minimalist Vegan Leather Tote Bag",
+      "category": "tote-bags",
+      "price": 1299,
+      "mrp": 1999,
+      "rating": 4.8,
+      "reviews": 1532,
+      "image": "/images/products/p09.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Minimalist Vegan Leather Tote Bag from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Premium vegan leather",
+        "Inner zip pocket and phone sleeve",
+        "Fits a 13\" laptop",
+        "1-year stitching warranty"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            {
+              "label": "Caramel",
+              "hex": "#B07A4F"
+            },
+            {
+              "label": "Black",
+              "hex": "#2B2420"
+            },
+            {
+              "label": "Olive",
+              "hex": "#6B6B3A"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p09--caramel",
+          "values": [
+            "Caramel"
+          ],
+          "price": 1299,
+          "mrp": 1999,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p09--black",
+          "values": [
+            "Black"
+          ],
+          "price": 1299,
+          "mrp": 1999,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p09--olive",
+          "values": [
+            "Olive"
+          ],
+          "price": 1299,
+          "mrp": 1999,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p10",
+      "title": "Structured Mini Crossbody Bag, Caramel",
+      "category": "crossbody-slings",
+      "price": 999,
+      "mrp": 1699,
+      "rating": 4.6,
+      "reviews": 860,
+      "image": "/images/products/p10.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Structured Mini Crossbody Bag, Caramel from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Premium vegan leather",
+        "Inner zip pocket and phone sleeve",
+        "Fits a 13\" laptop",
+        "1-year stitching warranty"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            {
+              "label": "Caramel",
+              "hex": "#B07A4F"
+            },
+            {
+              "label": "Ivory",
+              "hex": "#EFE6D6"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p10--caramel",
+          "values": [
+            "Caramel"
+          ],
+          "price": 999,
+          "mrp": 1699,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p10--ivory",
+          "values": [
+            "Ivory"
+          ],
+          "price": 999,
+          "mrp": 1699,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p11",
+      "title": "Canvas Everyday Shopper Tote, Oat",
+      "category": "tote-bags",
+      "price": 449,
+      "mrp": 799,
+      "rating": 4.5,
+      "reviews": 1104,
+      "image": "/images/products/p11.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Canvas Everyday Shopper Tote, Oat from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Premium vegan leather",
+        "Inner zip pocket and phone sleeve",
+        "Fits a 13\" laptop",
+        "1-year stitching warranty"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p12",
+      "title": "Floral Summer Linen Midi Dress",
+      "category": "dresses",
+      "price": 1599,
+      "mrp": 2499,
+      "rating": 4.7,
+      "reviews": 1290,
+      "image": "/images/products/p12.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Floral Summer Linen Midi Dress from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "100% breathable cotton / linen",
+        "Relaxed, true-to-size fit",
+        "Machine wash cold",
+        "Model is 5'7\" and wears size S"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            {
+              "label": "XS"
+            },
+            {
+              "label": "S"
+            },
+            {
+              "label": "M"
+            },
+            {
+              "label": "L"
+            },
+            {
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p12--xs",
+          "values": [
+            "XS"
+          ],
+          "price": 1599,
+          "mrp": 2499,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p12--s",
+          "values": [
+            "S"
+          ],
+          "price": 1599,
+          "mrp": 2499,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p12--m",
+          "values": [
+            "M"
+          ],
+          "price": 1599,
+          "mrp": 2499,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p12--l",
+          "values": [
+            "L"
+          ],
+          "price": 1599,
+          "mrp": 2499,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p12--xl",
+          "values": [
+            "XL"
+          ],
+          "price": 1599,
+          "mrp": 2499,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p13",
+      "title": "Tiered Cotton Maxi Dress, Terracotta",
+      "category": "dresses",
+      "price": 1399,
+      "mrp": 2799,
+      "rating": 4.5,
+      "reviews": 688,
+      "image": "/images/products/p13.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Tiered Cotton Maxi Dress, Terracotta from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "100% breathable cotton / linen",
+        "Relaxed, true-to-size fit",
+        "Machine wash cold",
+        "Model is 5'7\" and wears size S"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            {
+              "label": "Terracotta",
+              "hex": "#C2632F"
+            },
+            {
+              "label": "Sage",
+              "hex": "#8FB19A"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            {
+              "label": "S"
+            },
+            {
+              "label": "M"
+            },
+            {
+              "label": "L"
+            },
+            {
+              "label": "XL"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p13--terracotta-s",
+          "values": [
+            "Terracotta",
+            "S"
+          ],
+          "price": 1399,
+          "mrp": 2799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p13--terracotta-m",
+          "values": [
+            "Terracotta",
+            "M"
+          ],
+          "price": 1399,
+          "mrp": 2799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p13--terracotta-l",
+          "values": [
+            "Terracotta",
+            "L"
+          ],
+          "price": 1399,
+          "mrp": 2799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p13--terracotta-xl",
+          "values": [
+            "Terracotta",
+            "XL"
+          ],
+          "price": 1399,
+          "mrp": 2799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p13--sage-s",
+          "values": [
+            "Sage",
+            "S"
+          ],
+          "price": 1399,
+          "mrp": 2799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p13--sage-m",
+          "values": [
+            "Sage",
+            "M"
+          ],
+          "price": 1399,
+          "mrp": 2799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p13--sage-l",
+          "values": [
+            "Sage",
+            "L"
+          ],
+          "price": 1399,
+          "mrp": 2799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p13--sage-xl",
+          "values": [
+            "Sage",
+            "XL"
+          ],
+          "price": 1399,
+          "mrp": 2799,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p14",
+      "title": "Relaxed Wrap Dress in Organic Cotton",
+      "category": "dresses",
+      "price": 1199,
+      "mrp": 1899,
+      "rating": 4.6,
+      "reviews": 455,
+      "image": "/images/products/p14.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Relaxed Wrap Dress in Organic Cotton from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "100% breathable cotton / linen",
+        "Relaxed, true-to-size fit",
+        "Machine wash cold",
+        "Model is 5'7\" and wears size S"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            {
+              "label": "Blush",
+              "hex": "#E7B3AC"
+            },
+            {
+              "label": "Sage",
+              "hex": "#8FB19A"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            {
+              "label": "S"
+            },
+            {
+              "label": "M"
+            },
+            {
+              "label": "L"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p14--blush-s",
+          "values": [
+            "Blush",
+            "S"
+          ],
+          "price": 1199,
+          "mrp": 1899,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p14--blush-m",
+          "values": [
+            "Blush",
+            "M"
+          ],
+          "price": 1199,
+          "mrp": 1899,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p14--blush-l",
+          "values": [
+            "Blush",
+            "L"
+          ],
+          "price": 1199,
+          "mrp": 1899,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p14--sage-s",
+          "values": [
+            "Sage",
+            "S"
+          ],
+          "price": 1199,
+          "mrp": 1899,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p14--sage-m",
+          "values": [
+            "Sage",
+            "M"
+          ],
+          "price": 1199,
+          "mrp": 1899,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p14--sage-l",
+          "values": [
+            "Sage",
+            "L"
+          ],
+          "price": 1199,
+          "mrp": 1899,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p15",
+      "title": "Handwoven Cotton Boho Floor Mat",
+      "category": "floor-mats",
+      "price": 699,
+      "mrp": 1199,
+      "rating": 4.6,
+      "reviews": 2016,
+      "image": "/images/products/p15.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Handwoven Cotton Boho Floor Mat from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Handwoven cotton / jute",
+        "Anti-skid backing",
+        "Hand wash or dry clean"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            {
+              "label": "60 × 90 cm"
+            },
+            {
+              "label": "90 × 150 cm"
+            },
+            {
+              "label": "120 × 180 cm"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p15--60-90-cm",
+          "values": [
+            "60 × 90 cm"
+          ],
+          "price": 699,
+          "mrp": 1199,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p15--90-150-cm",
+          "values": [
+            "90 × 150 cm"
+          ],
+          "price": 1199,
+          "mrp": 1999,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p15--120-180-cm",
+          "values": [
+            "120 × 180 cm"
+          ],
+          "price": 1799,
+          "mrp": 2999,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p16",
+      "title": "Jute Braided Round Rug, 120cm",
+      "category": "rugs-runners",
+      "price": 1899,
+      "mrp": 3799,
+      "rating": 4.4,
+      "reviews": 389,
+      "image": "/images/products/p16.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Jute Braided Round Rug, 120cm from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Handwoven cotton / jute",
+        "Anti-skid backing",
+        "Hand wash or dry clean"
+      ],
+      "options": [
+        {
+          "name": "Diameter",
+          "values": [
+            {
+              "label": "90 cm"
+            },
+            {
+              "label": "120 cm"
+            },
+            {
+              "label": "150 cm"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p16--90-cm",
+          "values": [
+            "90 cm"
+          ],
+          "price": 1299,
+          "mrp": 2599,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p16--120-cm",
+          "values": [
+            "120 cm"
+          ],
+          "price": 1899,
+          "mrp": 3799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p16--150-cm",
+          "values": [
+            "150 cm"
+          ],
+          "price": 2599,
+          "mrp": 4999,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p17",
+      "title": "Insulated Steel Bottle 750ml, Forest",
+      "category": "bottles-tumblers",
+      "price": 549,
+      "mrp": 899,
+      "rating": 4.7,
+      "reviews": 2890,
+      "image": "/images/products/p17.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Insulated Steel Bottle 750ml, Forest from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "BPA-free, food-safe materials",
+        "Dishwasher safe",
+        "Leak-proof lid"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            {
+              "label": "Forest",
+              "hex": "#184E44"
+            },
+            {
+              "label": "Sand",
+              "hex": "#E6D3B3"
+            },
+            {
+              "label": "Terracotta",
+              "hex": "#C2632F"
+            }
+          ]
+        },
+        {
+          "name": "Capacity",
+          "values": [
+            {
+              "label": "500 ml"
+            },
+            {
+              "label": "750 ml"
+            },
+            {
+              "label": "1 L"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p17--forest-500-ml",
+          "values": [
+            "Forest",
+            "500 ml"
+          ],
+          "price": 449,
+          "mrp": 749,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p17--forest-750-ml",
+          "values": [
+            "Forest",
+            "750 ml"
+          ],
+          "price": 549,
+          "mrp": 899,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p17--forest-1-l",
+          "values": [
+            "Forest",
+            "1 L"
+          ],
+          "price": 649,
+          "mrp": 1099,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p17--sand-500-ml",
+          "values": [
+            "Sand",
+            "500 ml"
+          ],
+          "price": 449,
+          "mrp": 749,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p17--sand-750-ml",
+          "values": [
+            "Sand",
+            "750 ml"
+          ],
+          "price": 549,
+          "mrp": 899,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p17--sand-1-l",
+          "values": [
+            "Sand",
+            "1 L"
+          ],
+          "price": 649,
+          "mrp": 1099,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p17--terracotta-500-ml",
+          "values": [
+            "Terracotta",
+            "500 ml"
+          ],
+          "price": 449,
+          "mrp": 749,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p17--terracotta-750-ml",
+          "values": [
+            "Terracotta",
+            "750 ml"
+          ],
+          "price": 549,
+          "mrp": 899,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p17--terracotta-1-l",
+          "values": [
+            "Terracotta",
+            "1 L"
+          ],
+          "price": 649,
+          "mrp": 1099,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p18",
+      "title": "Reusable Glass Food Containers, Set of 4",
+      "category": "food-storage",
+      "price": 799,
+      "mrp": 1299,
+      "rating": 4.5,
+      "reviews": 932,
+      "image": "/images/products/p18.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Reusable Glass Food Containers, Set of 4 from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "BPA-free, food-safe materials",
+        "Dishwasher safe",
+        "Leak-proof lid"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p19",
+      "title": "Sandalwood & Amber Soy Candle 200g",
+      "category": "jar-candles",
+      "price": 449,
+      "mrp": 699,
+      "rating": 4.8,
+      "reviews": 1745,
+      "image": "/images/products/p19.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Sandalwood & Amber Soy Candle 200g from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "100% soy wax, cotton wick",
+        "40+ hours burn time (200 g)",
+        "Phthalate-free fragrance"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            {
+              "label": "100 g"
+            },
+            {
+              "label": "200 g"
+            },
+            {
+              "label": "400 g"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p19--100-g",
+          "values": [
+            "100 g"
+          ],
+          "price": 299,
+          "mrp": 449,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p19--200-g",
+          "values": [
+            "200 g"
+          ],
+          "price": 449,
+          "mrp": 699,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p19--400-g",
+          "values": [
+            "400 g"
+          ],
+          "price": 799,
+          "mrp": 1199,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p20",
+      "title": "Packing Cubes Travel Organizer, Set of 6",
+      "category": "packing-cubes",
+      "price": 899,
+      "mrp": 1799,
+      "rating": 4.6,
+      "reviews": 1210,
+      "image": "/images/products/p20.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Packing Cubes Travel Organizer, Set of 6 from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Lightweight ripstop fabric",
+        "Mesh panels for breathability",
+        "Set includes 3 sizes"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            {
+              "label": "Forest",
+              "hex": "#184E44"
+            },
+            {
+              "label": "Terracotta",
+              "hex": "#C2632F"
+            },
+            {
+              "label": "Sage",
+              "hex": "#8FB19A"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p20--forest",
+          "values": [
+            "Forest"
+          ],
+          "price": 899,
+          "mrp": 1799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p20--terracotta",
+          "values": [
+            "Terracotta"
+          ],
+          "price": 899,
+          "mrp": 1799,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p20--sage",
+          "values": [
+            "Sage"
+          ],
+          "price": 899,
+          "mrp": 1799,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p21",
+      "title": "Coconut & Shea Body Butter 200g",
+      "category": "body-butters-lotions",
+      "price": 399,
+      "mrp": 599,
+      "rating": 4.7,
+      "reviews": 1388,
+      "image": "/images/products/p21.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Coconut & Shea Body Butter 200g from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Natural butters and oils",
+        "No parabens or sulphates",
+        "Cruelty-free"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p22",
+      "title": "Cold-Pressed Botanical Soap Trio",
+      "category": "soaps",
+      "price": 299,
+      "mrp": 499,
+      "rating": 4.5,
+      "reviews": 702,
+      "image": "/images/products/p22.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Cold-Pressed Botanical Soap Trio from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Natural butters and oils",
+        "No parabens or sulphates",
+        "Cruelty-free"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p23",
+      "title": "Lavender Pillow Mist & Candle Gift Set",
+      "category": "candle-gift-sets",
+      "price": 799,
+      "mrp": 1599,
+      "rating": 4.6,
+      "reviews": 418,
+      "image": "/images/products/p23.svg",
+      "gallery": [],
+      "description": "",
+      "details": "Lavender Pillow Mist & Candle Gift Set from AURA. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "100% soy wax, cotton wick",
+        "40+ hours burn time (200 g)",
+        "Phthalate-free fragrance"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p24",
+      "title": "AURA Glow Ritual Skincare Kit",
+      "category": "skincare-kits",
+      "price": 1499,
+      "mrp": 2499,
+      "rating": 4.9,
+      "reviews": 3820,
+      "image": "/images/products/p24.svg",
+      "gallery": [],
+      "description": "Our best-selling four-step ritual: gentle cleanser, Vitamin C serum, ceramide moisturiser and SPF 50. Dermatologist-tested and fragrance-free.",
+      "details": "Our best-selling four-step ritual: gentle cleanser, Vitamin C serum, ceramide moisturiser and SPF 50. Dermatologist-tested and fragrance-free. Thoughtfully designed in India and made in small batches. Every piece is quality-checked before it ships.",
+      "highlights": [
+        "Dermatologist tested",
+        "Fragrance-free and vegan",
+        "Suitable for all skin types",
+        "Made in India"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p25",
+      "title": "Stoneware Coffee Mug Set of 2, Ivory & Sage",
+      "category": "mugs-cups",
+      "price": 699,
+      "mrp": 999,
+      "rating": 4.6,
+      "reviews": 86,
+      "image": "/images/products/p25.svg",
+      "gallery": [],
+      "description": "Hand-glazed stoneware mugs for slow mornings.",
+      "details": "A pair of 350ml stoneware mugs with a reactive glaze — no two are exactly alike. Microwave and dishwasher safe.",
+      "highlights": [
+        "350ml each",
+        "Microwave & dishwasher safe",
+        "Lead-free glaze"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p26",
+      "title": "Mango Wood Serving Bowl, Large",
+      "category": "serveware",
+      "price": 849,
+      "mrp": 1199,
+      "rating": 4.4,
+      "reviews": 52,
+      "image": "/images/products/p26.svg",
+      "gallery": [],
+      "description": "A warm, hand-turned bowl for salads and fruit.",
+      "details": "Turned from sustainably sourced mango wood and finished with food-safe oil. 28cm across.",
+      "highlights": [
+        "28cm diameter",
+        "Food-safe finish",
+        "Hand wash only"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p27",
+      "title": "Percale Cotton Bedsheet Set, 300 TC",
+      "category": "bedsheets",
+      "price": 1199,
+      "mrp": 1999,
+      "rating": 4.5,
+      "reviews": 131,
+      "image": "/images/products/p27.svg",
+      "gallery": [],
+      "description": "Crisp, cool percale that softens with every wash.",
+      "details": "100% cotton percale weave with one flat sheet and pillow covers. Breathable and ideal for Indian summers.",
+      "highlights": [
+        "100% cotton, 300 thread count",
+        "Includes pillow covers",
+        "Fade-resistant dyes"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            {
+              "label": "Single"
+            },
+            {
+              "label": "Double"
+            },
+            {
+              "label": "King"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p27--single",
+          "values": [
+            "Single"
+          ],
+          "price": 1199,
+          "mrp": 1999,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p27--double",
+          "values": [
+            "Double"
+          ],
+          "price": 1599,
+          "mrp": 2499,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p27--king",
+          "values": [
+            "King"
+          ],
+          "price": 1899,
+          "mrp": 2999,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p28",
+      "title": "Waffle-Knit Cotton Throw Blanket",
+      "category": "throws-blankets",
+      "price": 1299,
+      "mrp": 1999,
+      "rating": 4.7,
+      "reviews": 64,
+      "image": "/images/products/p28.svg",
+      "gallery": [],
+      "description": "A light, textured throw for the sofa or bed.",
+      "details": "Woven in a breathable waffle knit with tasselled ends. 130 × 170cm.",
+      "highlights": [
+        "130 × 170cm",
+        "Pure cotton",
+        "Machine washable"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p29",
+      "title": "Gold-Plated Hoop Earrings with Jade Drop",
+      "category": "earrings",
+      "price": 499,
+      "mrp": 899,
+      "rating": 4.3,
+      "reviews": 77,
+      "image": "/images/products/p29.svg",
+      "gallery": [],
+      "description": "Everyday hoops with a little colour.",
+      "details": "Brass hoops with 18k gold plating and a jade-tone drop. Nickel-free and lightweight.",
+      "highlights": [
+        "18k gold plated",
+        "Nickel-free",
+        "Lightweight, 6g"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p30",
+      "title": "Pure Cotton Block-Print Stole",
+      "category": "scarves-stoles",
+      "price": 599,
+      "mrp": 999,
+      "rating": 4.5,
+      "reviews": 45,
+      "image": "/images/products/p30.svg",
+      "gallery": [],
+      "description": "Hand block-printed in Jaipur.",
+      "details": "Soft mul cotton stole, hand block-printed with natural dyes. 70 × 200cm with tasselled edges.",
+      "highlights": [
+        "70 × 200cm",
+        "Hand block-printed",
+        "Natural dyes"
+      ],
+      "options": [
+        {
+          "name": "Colour",
+          "values": [
+            {
+              "label": "Rose",
+              "hex": "#D98AA9"
+            },
+            {
+              "label": "Indigo",
+              "hex": "#3B4F8C"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "p30--rose",
+          "values": [
+            "Rose"
+          ],
+          "price": 599,
+          "mrp": 999,
+          "sku": "",
+          "image": ""
+        },
+        {
+          "id": "p30--indigo",
+          "values": [
+            "Indigo"
+          ],
+          "price": 649,
+          "mrp": 999,
+          "sku": "",
+          "image": ""
+        }
+      ],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p31",
+      "title": "Self-Care Gift Hamper",
+      "category": "gift-hampers",
+      "price": 2499,
+      "mrp": 3499,
+      "rating": 4.8,
+      "reviews": 38,
+      "image": "/images/products/p31.svg",
+      "gallery": [],
+      "description": "A ready-to-gift basket of AURA favourites.",
+      "details": "A woven basket with a body butter, soy candle, face mist and a handwritten note. Gift-wrapped at no extra cost.",
+      "highlights": [
+        "Free gift wrap & note",
+        "4 full-size favourites",
+        "Reusable woven basket"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    },
+    {
+      "id": "p32",
+      "title": "AURA Signature Gift Box",
+      "category": "gift-sets",
+      "price": 1499,
+      "mrp": 1999,
+      "rating": 4.6,
+      "reviews": 29,
+      "image": "/images/products/p32.svg",
+      "gallery": [],
+      "description": "Our bestsellers in a keepsake box.",
+      "details": "A face serum, lip balm and mini candle in a rigid keepsake box with a satin ribbon.",
+      "highlights": [
+        "Keepsake box",
+        "3 bestsellers",
+        "Ready to gift"
+      ],
+      "options": [],
+      "variants": [],
+      "sku": "",
+      "status": "live",
+      "createdAt": 10000000
+    }
+  ],
+  "sections": {
+    "bestSellers": [
+      "p01",
+      "p15",
+      "p09",
+      "p12",
+      "p05",
+      "p17",
+      "p19",
+      "p02",
+      "p10",
+      "p21"
+    ],
+    "bestDeals": [
+      "p16",
+      "p13",
+      "p04",
+      "p20",
+      "p23"
+    ],
+    "featuredLeft": [
+      "p03",
+      "p07",
+      "p11"
+    ],
+    "featuredSpotlight": "p24",
+    "featuredRight": [
+      "p14",
+      "p06",
+      "p18"
+    ]
+  },
+  "banners": {
+    "hero": [
+      {
+        "id": "hero-1",
+        "title": "Elevate your everyday lifestyle & space",
+        "subtitle": "Curated skincare, decor & essentials delivered fast.",
+        "cta": "Shop Now",
+        "href": "/products",
+        "bg": "bg-aura-sand",
+        "images": [
+          "/images/products/p24.svg",
+          "/images/products/p05.svg"
+        ],
+        "category": "skincare",
+        "active": true
+      },
+      {
+        "id": "hero-2",
+        "title": "Signature collections crafted just for you",
+        "subtitle": "Style meets comfort. Shop more, save more.",
+        "cta": "Shop Now",
+        "href": "/products?category=bags",
+        "bg": "bg-aura-sage",
+        "images": [
+          "/images/products/p10.svg",
+          "/images/products/p12.svg"
+        ],
+        "category": "bags",
+        "active": true
+      }
+    ],
+    "mini": [
+      {
+        "id": "mini-1",
+        "title": "Get the best deals! Save up to 50% OFF",
+        "subtitle": "",
+        "cta": "Shop Now",
+        "href": "/products?sort=discount",
+        "bg": "bg-aura-peach",
+        "images": [
+          "/images/products/p04.svg"
+        ],
+        "category": "skincare",
+        "active": true
+      },
+      {
+        "id": "mini-2",
+        "title": "Add extra charm to your living space",
+        "subtitle": "",
+        "cta": "Shop Now",
+        "href": "/products",
+        "bg": "bg-aura-cream",
+        "images": [
+          "/images/products/p15.svg"
+        ],
+        "category": "mats",
+        "active": true
+      },
+      {
+        "id": "mini-3",
+        "title": "Everyday style you can trust",
+        "subtitle": "",
+        "cta": "Shop Now",
+        "href": "/products",
+        "bg": "bg-aura-sage",
+        "images": [
+          "/images/products/p09.svg"
+        ],
+        "category": "bags",
+        "active": true
+      }
+    ],
+    "mid": [
+      {
+        "id": "mid-1",
+        "title": "Refresh your home with artisan decor",
+        "subtitle": "Hand-thrown ceramics, woven textiles and warm light.",
+        "cta": "Shop Now",
+        "href": "/products?category=home-decor",
+        "bg": "bg-aura-apricot",
+        "images": [
+          "/images/products/p06.svg"
+        ],
+        "category": "home-decor",
+        "active": true
+      },
+      {
+        "id": "mid-2",
+        "title": "Crafted for those who love effortless style",
+        "subtitle": "Breathable linens and everyday totes, made to last.",
+        "cta": "Shop Now",
+        "href": "/products?category=apparel",
+        "bg": "bg-aura-mint",
+        "images": [
+          "/images/products/p14.svg"
+        ],
+        "category": "apparel",
+        "active": true
+      }
+    ],
+    "exclusive": [
+      {
+        "id": "ex-1",
+        "title": "Where sustainable craft meets modern living",
+        "subtitle": "Small-batch pieces from artisan partners across India.",
+        "cta": "Shop Now",
+        "href": "/products",
+        "bg": "bg-aura-lavender",
+        "images": [
+          "/images/products/p16.svg",
+          "/images/products/p19.svg"
+        ],
+        "category": "mats",
+        "active": true
+      },
+      {
+        "id": "ex-2",
+        "title": "Pure ingredients & timeless comfort in every piece",
+        "subtitle": "Clean formulas and natural fibres — nothing you don't need.",
+        "cta": "Shop Now",
+        "href": "/products",
+        "bg": "bg-aura-champagne",
+        "images": [
+          "/images/products/p21.svg",
+          "/images/products/p01.svg"
+        ],
+        "category": "bath-body",
+        "active": true
+      }
+    ]
+  },
+  "coupons": [
+    {
+      "code": "WELCOME10",
+      "description": "10% off your first order, up to ₹200 (min. ₹499)",
+      "type": "percent",
+      "value": 10,
+      "minOrder": 499,
+      "maxDiscount": 200,
+      "active": true,
+      "public": true,
+      "expiresOn": "",
+      "usageLimit": 0
+    },
+    {
+      "code": "FLAT150",
+      "description": "Flat ₹150 off on orders above ₹1,499",
+      "type": "flat",
+      "value": 150,
+      "minOrder": 1499,
+      "maxDiscount": 0,
+      "active": true,
+      "public": true,
+      "expiresOn": "",
+      "usageLimit": 0
+    },
+    {
+      "code": "AURAVIP",
+      "description": "20% off for VIP customers, up to ₹500",
+      "type": "percent",
+      "value": 20,
+      "minOrder": 999,
+      "maxDiscount": 500,
+      "active": true,
+      "public": false,
+      "expiresOn": "",
+      "usageLimit": 100
+    }
+  ],
+  "settings": {
+    "shippingFee": 49,
+    "freeShippingAbove": 499,
+    "codEnabled": true,
+    "codFee": 0,
+    "codMaxOrder": 10000,
+    "razorpayEnabled": true,
+    "deliveryDaysMin": 3,
+    "deliveryDaysMax": 6,
+    "returnDays": 7,
+    "maxQtyPerItem": 10
+  },
+  "appearance": {
+    "colors": {
+      "topbar": "#4a1fb8",
+      "header": "#5b2bd0",
+      "primary": "#5226c4",
+      "offer": "#e53950",
+      "price": "#e53950",
+      "footer": "#2a1170",
+      "text": "#1d1b29",
+      "background": "#f7f6fb"
+    },
+    "headerLogo": "",
+    "footerLogo": "",
+    "headerLogoHeight": 40,
+    "footerLogoHeight": 44,
+    "showName": false
+  }
+}

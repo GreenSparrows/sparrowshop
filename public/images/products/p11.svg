@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7EEDD"/><stop offset="1" stop-color="#E9D6B2"/></linearGradient><radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3b2a1a" stop-opacity=".28"/><stop offset="1" stop-color="#3b2a1a" stop-opacity="0"/></radialGradient><linearGradient id="cv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F1E6D2"/><stop offset="1" stop-color="#D9C8A8"/></linearGradient></defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<circle cx="300" cy="290" r="215" fill="#fff" opacity=".38"/>
+<circle cx="470" cy="120" r="60" fill="#fff" opacity=".22"/>
+<ellipse cx="300" cy="505" rx="160" ry="16" fill="url(#sh)"/>
+<rect x="214" y="150" width="20" height="140" rx="6" fill="#B9A27D"/><rect x="366" y="150" width="20" height="140" rx="6" fill="#B9A27D"/>
+<path d="M224 160 Q300 70 376 160" stroke="#B9A27D" stroke-width="20" fill="none" stroke-linecap="round"/>
+<rect x="175" y="265" width="250" height="238" rx="8" fill="url(#cv)"/>
+<rect x="175" y="265" width="250" height="18" fill="#E2D3B6"/>
+<text x="300" y="380" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" letter-spacing="10" fill="#184E44">AURA</text>
+<text x="300" y="410" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="3" fill="#184E44">EVERYDAY LIVING</text>
+<path d="M300 435 a14 14 0 0 1 0 0" /><circle cx="300" cy="448" r="10" fill="#D97736"/>
+</svg>

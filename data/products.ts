@@ -1,0 +1,568 @@
+/**
+ * AURA — store types, brand settings and shared helpers.
+ * ------------------------------------------------------------
+ * The catalogue (products, categories, banners, sections, coupons, settings)
+ * lives in `content/store.json` and stock lives in `content/inventory.json`.
+ * Both are edited from the admin dashboard at /admin. Everything in this file
+ * is safe to use on both the server and in the browser.
+ */
+
+import { normalizeAppearance, type Appearance } from "./theme";
+import { normalizePages, type Pages } from "./pages";
+export type { Appearance } from "./theme";
+
+export type CategoryId = string;
+export type ProductStatus = "live" | "draft";
+export type BannerGroup = "hero" | "mini" | "mid" | "exclusive";
+
+export interface Category {
+  id: CategoryId;
+  label: string;
+  /** Tile image (path or URL). Empty → pastel icon tile */
+  image: string;
+  /** Tailwind background class for the tile, e.g. "bg-aura-sage" */
+  tint: string;
+  hidden?: boolean;
+  /** Set on a subcategory: the id of its main category (one level deep) */
+  parent?: string;
+}
+
+export interface OptionValue {
+  label: string;
+  /** Swatch colour for colour options, e.g. "#184E44" */
+  hex?: string;
+}
+
+export interface ProductOption {
+  /** e.g. "Colour", "Size", "Pack" */
+  name: string;
+  values: OptionValue[];
+}
+
+export interface Variant {
+  /** Globally unique, e.g. "p12--sage-m" */
+  id: string;
+  /** One value per option, in option order */
+  values: string[];
+  price: number;
+  mrp: number;
+  sku?: string;
+  /** Optional photo shown when this variant is picked */
+  image?: string;
+}
+
+export interface Product {
+  id: string;
+  title: string;
+  category: CategoryId;
+  /** Used when the product has no variants */
+  price: number;
+  mrp: number;
+  rating: number;
+  reviews: number;
+  /** Main photo */
+  image: string;
+  /** Extra photos for the product page */
+  gallery: string[];
+  /** Short line used on the Featured spotlight card */
+  description?: string;
+  /** Longer text for the product page */
+  details?: string;
+  highlights: string[];
+  options: ProductOption[];
+  variants: Variant[];
+  sku?: string;
+  status: ProductStatus;
+  createdAt?: number;
+  /** The same product on other marketplaces ("Buy on Amazon" etc.). Empty = not shown. */
+  links?: MarketLinks;
+}
+
+export type Marketplace = "amazon" | "flipkart" | "meesho";
+export type MarketLinks = Partial<Record<Marketplace, string>>;
+export const MARKETPLACES: { id: Marketplace; label: string; host: RegExp; example: string }[] = [
+  { id: "amazon", label: "Amazon", host: /(^|\.)(amazon\.[a-z.]+|amzn\.[a-z.]+|a\.co)$/i, example: "https://www.amazon.in/dp/B0XXXXXXXX" },
+  { id: "flipkart", label: "Flipkart", host: /(^|\.)(flipkart\.com|fkrt\.it|fkrt\.cc)$/i, example: "https://www.flipkart.com/…/p/itm…" },
+  { id: "meesho", label: "Meesho", host: /(^|\.)(meesho\.com|msho\.in)$/i, example: "https://www.meesho.com/…/p/…" },
+];
+
+/** A marketplace link if it is a real https link to that marketplace, else "" */
+export function cleanMarketLink(id: Marketplace, v: unknown): string {
+  const s = typeof v === "string" ? v.trim() : "";
+  if (!s) return "";
+  try {
+    const u = new URL(/^https?:\/\//i.test(s) ? s : `https://${s}`);
+    const m = MARKETPLACES.find((x) => x.id === id)!;
+    return u.protocol === "https:" && m.host.test(u.hostname) ? u.href.slice(0, 600) : "";
+  } catch {
+    return "";
+  }
+}
+
+export interface Banner {
+  id: string;
+  title: string;
+  subtitle?: string;
+  cta: string;
+  href: string;
+  /** Tailwind background class (pastel) */
+  bg: string;
+  images: string[];
+  /** Category used for the image fallback tile */
+  category: CategoryId;
+  active?: boolean;
+}
+
+export interface Sections {
+  bestSellers: string[];
+  bestDeals: string[];
+  featuredLeft: string[];
+  featuredSpotlight: string;
+  featuredRight: string[];
+}
+
+export interface Coupon {
+  code: string;
+  description: string;
+  type: "percent" | "flat";
+  value: number;
+  minOrder: number;
+  /** Cap for percent coupons (0 = no cap) */
+  maxDiscount: number;
+  active: boolean;
+  /** Shown as an offer on product and cart pages */
+  public: boolean;
+  /** yyyy-mm-dd, empty = never */
+  expiresOn: string;
+  /** Total uses allowed (0 = unlimited) */
+  usageLimit: number;
+}
+
+export interface Settings {
+  shippingFee: number;
+  freeShippingAbove: number;
+  codEnabled: boolean;
+  codFee: number;
+  /** COD not offered above this total (0 = no limit) */
+  codMaxOrder: number;
+  razorpayEnabled: boolean;
+  deliveryDaysMin: number;
+  deliveryDaysMax: number;
+  returnDays: number;
+  /** Highest quantity of one item per order */
+  maxQtyPerItem: number;
+  /** Email customers when their order is placed, confirmed, packed, shipped, delivered or cancelled */
+  orderEmails: boolean;
+}
+
+export interface StoreContent {
+  categories: Category[];
+  products: Product[];
+  sections: Sections;
+  banners: Record<BannerGroup, Banner[]>;
+  coupons: Coupon[];
+  settings: Settings;
+  /** Theme colours and logos (Admin → Appearance) */
+  appearance: Appearance;
+  /** Privacy, returns, shipping and terms pages */
+  pages: Pages;
+}
+
+/** Stock per product (no variants) or per variant id */
+export type Inventory = Record<string, number>;
+
+/** A product as the shop sees it: with its stock attached */
+export type ShopProduct = Product & { stock: Record<string, number> };
+
+/** What the shop renders: only live products, visible categories, active banners */
+export interface Storefront {
+  categories: Category[];
+  products: ShopProduct[];
+  bestSellers: ShopProduct[];
+  bestDeals: ShopProduct[];
+  featured: { left: ShopProduct[]; spotlight?: ShopProduct; right: ShopProduct[] };
+  banners: Record<BannerGroup, Banner[]>;
+  settings: Settings;
+  appearance: Appearance;
+  offers: Pick<Coupon, "code" | "description">[];
+}
+
+/* ------------------------------------------------------------------ */
+/* Brand & fixed settings                                              */
+/* ------------------------------------------------------------------ */
+
+export const brand = {
+  name: "AURA",
+  tagline: "Everyday Living, Elevated",
+  supportEmail: "care@aura.in",
+  supportPhone: "+91 80000 12345",
+};
+
+export const deliveryLocations = [
+  { city: "Kochi", pincode: "682001" },
+  { city: "Bengaluru", pincode: "560001" },
+  { city: "Mumbai", pincode: "400001" },
+  { city: "New Delhi", pincode: "110001" },
+  { city: "Chennai", pincode: "600001" },
+];
+
+export const DEFAULT_SETTINGS: Settings = {
+  shippingFee: 49,
+  freeShippingAbove: 499,
+  codEnabled: true,
+  codFee: 0,
+  codMaxOrder: 10000,
+  razorpayEnabled: true,
+  deliveryDaysMin: 3,
+  deliveryDaysMax: 6,
+  returnDays: 7,
+  maxQtyPerItem: 10,
+  orderEmails: true,
+};
+
+export const INDIAN_STATES = [
+  "Andaman and Nicobar Islands", "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chandigarh", "Chhattisgarh",
+  "Dadra and Nagar Haveli and Daman and Diu", "Delhi", "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jammu and Kashmir",
+  "Jharkhand", "Karnataka", "Kerala", "Ladakh", "Lakshadweep", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya",
+  "Mizoram", "Nagaland", "Odisha", "Puducherry", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana", "Tripura",
+  "Uttar Pradesh", "Uttarakhand", "West Bengal",
+];
+
+/** How many products each homepage section shows (matches the page layout) */
+export const SECTION_LIMITS = { bestSellers: 10, bestDeals: 5, featuredLeft: 3, featuredRight: 3 } as const;
+
+/** How many categories appear directly in the sub-nav; the rest go under "More ▼" */
+export const SUBNAV_CATEGORY_COUNT = 5;
+
+/** Pastel grounds the admin can pick for category tiles and banners */
+export const TINTS = [
+  { cls: "bg-aura-sand", name: "Sunshine", hex: "#ffd23f" },
+  { cls: "bg-aura-sage", name: "Lavender", hex: "#c4a3f7" },
+  { cls: "bg-aura-blush", name: "Pink", hex: "#f8b3cf" },
+  { cls: "bg-aura-peach", name: "Tangerine", hex: "#fb9f5c" },
+  { cls: "bg-aura-cream", name: "Mango", hex: "#ffd84d" },
+  { cls: "bg-aura-mint", name: "Lime", hex: "#d4e65a" },
+  { cls: "bg-aura-olive", name: "Pistachio", hex: "#c9de6b" },
+  { cls: "bg-aura-apricot", name: "Apricot", hex: "#f9a45f" },
+  { cls: "bg-aura-lavender", name: "Orchid", hex: "#e7a8ec" },
+  { cls: "bg-aura-champagne", name: "Marigold", hex: "#ffcb3d" },
+] as const;
+
+export const BANNER_GROUPS: { id: BannerGroup; label: string; slots: number; size: string; hint: string }[] = [
+  { id: "hero", label: "Hero", slots: 2, size: "1000 × 800 px", hint: "Two large banners under the categories" },
+  { id: "mini", label: "Mini", slots: 1, size: "600 × 600 px", hint: "Three small banners after Best Sellers" },
+  { id: "mid", label: "Mid-page", slots: 1, size: "800 × 600 px", hint: "Two banners after Best Deals" },
+  { id: "exclusive", label: "Exclusive", slots: 2, size: "800 × 600 px", hint: "Two banners at the bottom" },
+];
+
+/* ------------------------------------------------------------------ */
+/* Small helpers                                                       */
+/* ------------------------------------------------------------------ */
+
+export const discountPercent = (p: { price: number; mrp: number }) =>
+  p.mrp > 0 ? Math.max(0, Math.round((1 - p.price / p.mrp) * 100)) : 0;
+
+export const formatPrice = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
+
+export const formatReviews = (n: number) =>
+  n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, "")}k` : String(n);
+
+export const categoryLabel = (categories: Category[], id: string) =>
+  id === "all" ? "All" : categories.find((c) => c.id === id)?.label ?? id;
+
+/* Categories & subcategories (one level: a subcategory has a parent) */
+export const topCategories = <C extends Category>(cats: C[]) => cats.filter((c) => !c.parent);
+export const subcategoriesOf = <C extends Category>(cats: C[], id: string) => cats.filter((c) => c.parent === id);
+export const parentCategory = <C extends Category>(cats: C[], id: string) => {
+  const c = cats.find((x) => x.id === id);
+  return c?.parent ? cats.find((x) => x.id === c.parent) : undefined;
+};
+/** The main category a category belongs to (itself for a main category) */
+export const rootCategoryId = (cats: Category[], id: string) => parentCategory(cats, id)?.id ?? id;
+/** A category and all its subcategories */
+export const categoryFamily = (cats: Category[], id: string) => new Set([id, ...subcategoriesOf(cats, id).map((c) => c.id)]);
+/** "Skincare › Face Serums" */
+export const categoryPath = (cats: Category[], id: string) => {
+  const parent = parentCategory(cats, id);
+  return parent ? `${parent.label} › ${categoryLabel(cats, id)}` : categoryLabel(cats, id);
+};
+/** Categories switched off in the admin, including subcategories of a hidden main category */
+export const hiddenCategoryIds = (cats: Category[]) => {
+  const off = new Set(cats.filter((c) => c.hidden).map((c) => c.id));
+  for (const c of cats) if (c.parent && off.has(c.parent)) off.add(c.id);
+  return off;
+};
+
+/** Main categories, each followed by its subcategories — the order used in lists and menus */
+export function categoryTree<C extends Category>(cats: C[]): { cat: C; subs: C[] }[] {
+  return topCategories(cats).map((cat) => ({ cat, subs: subcategoriesOf(cats, cat.id) }));
+}
+
+export const slugify = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/&/g, " and ")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 48) || "item";
+
+export const productUrl = (p: { id: string }) => `/products/${encodeURIComponent(p.id)}`;
+
+export const isColourOption = (o: ProductOption) => /colou?r|shade/i.test(o.name);
+
+export const variantLabel = (p: Product, v?: Variant) =>
+  v ? p.options.map((o, i) => `${o.name}: ${v.values[i]}`).join(", ") : "";
+
+/** Stock key: the variant id, or the product id when there are no variants */
+export const stockKey = (p: Product, v?: Variant) => (v ? v.id : p.id);
+
+export const stockOf = (p: ShopProduct, v?: Variant) => p.stock[stockKey(p, v)] ?? 0;
+
+export const hasVariants = (p: Product) => p.options.length > 0 && p.variants.length > 0;
+
+export const totalStock = (p: ShopProduct) =>
+  hasVariants(p) ? p.variants.reduce((s, v) => s + (p.stock[v.id] ?? 0), 0) : p.stock[p.id] ?? 0;
+
+/** Price shown on cards: the cheapest in-stock variant (or cheapest overall) */
+export function offerFor(p: ShopProduct): { price: number; mrp: number; from: boolean; variant?: Variant } {
+  if (!hasVariants(p)) return { price: p.price, mrp: p.mrp, from: false };
+  const pool = p.variants.filter((v) => (p.stock[v.id] ?? 0) > 0);
+  const list = pool.length ? pool : p.variants;
+  const best = list.reduce((a, b) => (b.price < a.price ? b : a));
+  const from = new Set(p.variants.map((v) => v.price)).size > 1;
+  return { price: best.price, mrp: best.mrp, from, variant: best };
+}
+
+export const findVariant = (p: Product, values: string[]) =>
+  p.variants.find((v) => v.values.length === values.length && v.values.every((x, i) => x === values[i]));
+
+export const variantId = (productId: string, values: string[]) => `${productId}--${slugify(values.join(" "))}`;
+
+/** Builds every combination of the option values, keeping prices/stock of variants that already exist. */
+export function buildVariants(p: Pick<Product, "id" | "price" | "mrp" | "options" | "variants">): Variant[] {
+  const opts = p.options.filter((o) => o.values.length);
+  if (!opts.length) return [];
+  let combos: string[][] = [[]];
+  for (const o of opts) combos = combos.flatMap((c) => o.values.map((v) => [...c, v.label]));
+  return combos.map((values) => {
+    const old = findVariant(p as Product, values);
+    return old ?? { id: variantId(p.id, values), values, price: p.price, mrp: p.mrp, sku: "", image: "" };
+  });
+}
+
+export function searchProducts<T extends Product>(products: T[], categories: Category[], query: string, limit = 6): T[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return [];
+  const terms = q.split(/\s+/);
+  return products
+    .map((p) => {
+      const hay = `${p.title} ${categoryPath(categories, p.category)} ${p.options.flatMap((o) => o.values.map((v) => v.label)).join(" ")}`.toLowerCase();
+      const score = terms.reduce((s, t) => (hay.includes(t) ? s + (p.title.toLowerCase().startsWith(t) ? 2 : 1) : s), 0);
+      return { p, score, all: terms.every((t) => hay.includes(t)) };
+    })
+    .filter((r) => r.all)
+    .sort((a, b) => b.score - a.score || b.p.reviews - a.p.reviews)
+    .slice(0, limit)
+    .map((r) => r.p);
+}
+
+export function deliveryWindow(s: Settings, from = new Date()) {
+  const fmt = (d: number) => {
+    const x = new Date(from);
+    x.setDate(x.getDate() + d);
+    return x.toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" });
+  };
+  return s.deliveryDaysMin === s.deliveryDaysMax ? fmt(s.deliveryDaysMin) : `${fmt(s.deliveryDaysMin)} – ${fmt(s.deliveryDaysMax)}`;
+}
+
+export function toStorefront(c: StoreContent, inventory: Inventory): Storefront {
+  const byId = new Map(c.categories.map((x) => [x.id, x]));
+  // a subcategory is shown only while its main category is shown too
+  const shown = c.categories.filter((x) => !x.hidden && (!x.parent || byId.get(x.parent)?.hidden === false));
+  const visibleCats = new Set(shown.map((x) => x.id));
+  const products: ShopProduct[] = c.products
+    .filter((p) => p.status === "live" && visibleCats.has(p.category))
+    .map((p) => {
+      const keys = hasVariants(p) ? p.variants.map((v) => v.id) : [p.id];
+      return { ...p, stock: Object.fromEntries(keys.map((k) => [k, Math.max(0, inventory[k] ?? 0)])) };
+    });
+  // empty categories stay off the shop until they have products
+  const used = new Set(products.map((p) => p.category));
+  const categories = shown.filter((x) => used.has(x.id) || shown.some((s) => s.parent === x.id && used.has(s.id)));
+  const productById = new Map(products.map((p) => [p.id, p]));
+  const pick = (ids: string[]) => ids.map((id) => productById.get(id)).filter((p): p is ShopProduct => !!p);
+  const banners = Object.fromEntries(
+    (Object.keys(c.banners) as BannerGroup[]).map((g) => [g, c.banners[g].filter((b) => b.active !== false)])
+  ) as Record<BannerGroup, Banner[]>;
+  const today = new Date().toISOString().slice(0, 10);
+  return {
+    categories,
+    products,
+    bestSellers: pick(c.sections.bestSellers).slice(0, SECTION_LIMITS.bestSellers),
+    bestDeals: pick(c.sections.bestDeals).slice(0, SECTION_LIMITS.bestDeals),
+    featured: {
+      left: pick(c.sections.featuredLeft).slice(0, SECTION_LIMITS.featuredLeft),
+      spotlight: productById.get(c.sections.featuredSpotlight),
+      right: pick(c.sections.featuredRight).slice(0, SECTION_LIMITS.featuredRight),
+    },
+    banners,
+    settings: c.settings,
+    appearance: c.appearance,
+    offers: c.coupons
+      .filter((x) => x.active && x.public && (!x.expiresOn || x.expiresOn >= today))
+      .map(({ code, description }) => ({ code, description })),
+  };
+}
+
+/* ------------------------------------------------------------------ */
+/* Validation — used by the API before anything is saved               */
+/* ------------------------------------------------------------------ */
+
+const str = (v: unknown, max = 500) => (typeof v === "string" ? v.slice(0, max) : "");
+export const num = (v: unknown, min = 0, max = 10_000_000) => {
+  const n = typeof v === "number" ? v : parseFloat(String(v));
+  return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : min;
+};
+const ids = (v: unknown) => (Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : []);
+const hexRe = /^#[0-9a-f]{6}$/i;
+
+function normalizeProduct(p: any): Product {
+  const id = str(p?.id, 60) || slugify(str(p?.title, 60));
+  const options: ProductOption[] = (Array.isArray(p?.options) ? p.options : [])
+    .slice(0, 3)
+    .map((o: any) => ({
+      name: str(o?.name, 30).trim() || "Option",
+      values: (Array.isArray(o?.values) ? o.values : [])
+        .map((v: any) => ({ label: str(typeof v === "string" ? v : v?.label, 40).trim(), hex: hexRe.test(str(v?.hex, 7)) ? str(v?.hex, 7) : undefined }))
+        .filter((v: OptionValue, i: number, a: OptionValue[]) => v.label && a.findIndex((x) => x.label === v.label) === i)
+        .slice(0, 20),
+    }))
+    .filter((o: ProductOption) => o.values.length);
+  const base = { id, price: num(p?.price), mrp: num(p?.mrp), options, variants: [] as Variant[] };
+  const given: Variant[] = (Array.isArray(p?.variants) ? p.variants : []).map((v: any) => ({
+    id: str(v?.id, 140),
+    values: ids(v?.values).map((x) => x.slice(0, 40)),
+    price: num(v?.price),
+    mrp: num(v?.mrp),
+    sku: str(v?.sku, 60),
+    image: str(v?.image, 1000),
+  }));
+  // keep only variants that match the current options, fill in missing combinations
+  const variants = buildVariants({ ...base, variants: given }).map((v) => ({ ...v, id: variantId(id, v.values), mrp: Math.max(v.mrp, v.price) }));
+  return {
+    id,
+    title: str(p?.title, 160).trim() || "Untitled product",
+    category: str(p?.category, 60),
+    price: num(p?.price),
+    mrp: Math.max(num(p?.mrp), num(p?.price)),
+    rating: Math.round(num(p?.rating, 0, 5) * 10) / 10,
+    reviews: Math.round(num(p?.reviews)),
+    image: str(p?.image, 1000),
+    gallery: ids(p?.gallery).filter(Boolean).slice(0, 8),
+    description: str(p?.description, 600),
+    details: str(p?.details, 5000),
+    highlights: ids(p?.highlights).map((h) => h.slice(0, 160)).filter((h) => h.trim()).slice(0, 10),
+    options,
+    variants,
+    sku: str(p?.sku, 60),
+    status: p?.status === "draft" ? "draft" : "live",
+    createdAt: num(p?.createdAt) || undefined,
+    links: Object.fromEntries(
+      MARKETPLACES.map((m) => [m.id, cleanMarketLink(m.id, p?.links?.[m.id])]).filter(([, v]) => v)
+    ) as MarketLinks,
+  };
+}
+
+export function normalizeContent(raw: unknown): StoreContent {
+  const r = (raw ?? {}) as Record<string, any>;
+  const categories: Category[] = (Array.isArray(r.categories) ? r.categories : [])
+    .map((c: any) => ({
+      id: slugify(str(c?.id, 60) || str(c?.label, 60)),
+      label: str(c?.label, 60) || "Untitled",
+      image: str(c?.image, 1000),
+      tint: str(c?.tint, 40) || "bg-aura-sand",
+      hidden: !!c?.hidden,
+      parent: str(c?.parent, 60).trim() ? slugify(str(c?.parent, 60)) : undefined,
+    }))
+    .filter((c: Category, i: number, a: Category[]) => a.findIndex((x) => x.id === c.id) === i);
+  // only one level: a parent must exist and be a main category itself
+  const mains = new Set(categories.filter((c) => !c.parent).map((c) => c.id));
+  for (const c of categories) if (!c.parent || c.parent === c.id || !mains.has(c.parent)) delete c.parent;
+
+  const products: Product[] = (Array.isArray(r.products) ? r.products : [])
+    .map(normalizeProduct)
+    .filter((p: Product, i: number, a: Product[]) => a.findIndex((x) => x.id === p.id) === i);
+
+  const s = (r.sections ?? {}) as Record<string, unknown>;
+  const known = new Set(products.map((p) => p.id));
+  const keep = (v: unknown) => [...new Set(ids(v))].filter((id) => known.has(id));
+  const sections: Sections = {
+    bestSellers: keep(s.bestSellers),
+    bestDeals: keep(s.bestDeals),
+    featuredLeft: keep(s.featuredLeft),
+    featuredSpotlight: known.has(str(s.featuredSpotlight)) ? str(s.featuredSpotlight) : "",
+    featuredRight: keep(s.featuredRight),
+  };
+
+  const b = (r.banners ?? {}) as Record<string, unknown>;
+  const banner = (x: any): Banner => ({
+    id: str(x?.id, 60) || `b-${Math.random().toString(36).slice(2, 8)}`,
+    title: str(x?.title, 160),
+    subtitle: str(x?.subtitle, 240),
+    cta: str(x?.cta, 40) || "Shop Now",
+    href: str(x?.href, 300) || "/products",
+    bg: str(x?.bg, 40) || "bg-aura-sand",
+    images: ids(x?.images).slice(0, 2),
+    category: str(x?.category, 60),
+    active: x?.active !== false,
+  });
+  const group = (g: BannerGroup) => (Array.isArray(b[g]) ? (b[g] as unknown[]).map(banner) : []);
+
+  const coupons: Coupon[] = (Array.isArray(r.coupons) ? r.coupons : [])
+    .map((c: any) => ({
+      code: str(c?.code, 24).toUpperCase().replace(/[^A-Z0-9]/g, ""),
+      description: str(c?.description, 160),
+      type: (c?.type === "flat" ? "flat" : "percent") as Coupon["type"],
+      value: num(c?.value, 0, c?.type === "flat" ? 1_000_000 : 90),
+      minOrder: num(c?.minOrder),
+      maxDiscount: num(c?.maxDiscount),
+      active: c?.active !== false,
+      public: !!c?.public,
+      expiresOn: /^\d{4}-\d{2}-\d{2}$/.test(str(c?.expiresOn, 10)) ? str(c?.expiresOn, 10) : "",
+      usageLimit: Math.round(num(c?.usageLimit)),
+    }))
+    .filter((c: Coupon, i: number, a: Coupon[]) => c.code && a.findIndex((x) => x.code === c.code) === i);
+
+  const st = { ...DEFAULT_SETTINGS, ...(r.settings ?? {}) } as Record<string, unknown>;
+  const settings: Settings = {
+    shippingFee: num(st.shippingFee, 0, 10000),
+    freeShippingAbove: num(st.freeShippingAbove, 0, 1_000_000),
+    codEnabled: st.codEnabled !== false,
+    codFee: num(st.codFee, 0, 10000),
+    codMaxOrder: num(st.codMaxOrder, 0, 10_000_000),
+    razorpayEnabled: st.razorpayEnabled !== false,
+    deliveryDaysMin: Math.round(num(st.deliveryDaysMin, 0, 60)),
+    deliveryDaysMax: Math.round(Math.max(num(st.deliveryDaysMax, 0, 60), num(st.deliveryDaysMin, 0, 60))),
+    returnDays: Math.round(num(st.returnDays, 0, 90)),
+    maxQtyPerItem: Math.round(num(st.maxQtyPerItem, 1, 99)) || 10,
+    orderEmails: st.orderEmails !== false,
+  };
+
+  return {
+    categories,
+    products,
+    sections,
+    banners: { hero: group("hero"), mini: group("mini"), mid: group("mid"), exclusive: group("exclusive") },
+    coupons,
+    settings,
+    appearance: normalizeAppearance(r.appearance),
+    pages: normalizePages(r.pages),
+  };
+}
+
+export function normalizeInventory(raw: unknown): Inventory {
+  const out: Inventory = {};
+  if (raw && typeof raw === "object")
+    for (const [k, v] of Object.entries(raw as Record<string, unknown>)) if (k.length <= 140) out[k] = Math.round(num(v, 0, 1_000_000));
+  return out;
+}

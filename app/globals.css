@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   AURA design tokens (Tailwind v4 — CSS-first config)
+   Theme: royal purple + bright banner colours, red offers.
+   Change a hex here and it changes everywhere (shop + admin).
+   The token names are kept from the first theme so no component
+   had to change: "emerald" = primary purple, "terracotta" = offer red.
+   ------------------------------------------------------------------ */
+@theme {
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Core brand */
+  --color-aura-night: #4a1fb8;      /* top utility bar */
+  --color-aura-deep: #5b2bd0;       /* header */
+  --color-aura-emerald: #5226c4;    /* primary purple: buttons, links, rating pills */
+  --color-aura-terracotta: #e53950; /* offers: discount badges, cart badge, buy buttons */
+  --color-aura-terracotta-dark: #c62a40;
+  --color-aura-price: #e53950;      /* selling prices */
+  --color-aura-footer: #2a1170;     /* footer */
+  --color-aura-ink: #1d1b29;
+  --color-aura-muted: #6c6880;
+  --color-aura-canvas: #f7f6fb;
+  --color-aura-line: #ebe8f3;
+
+  /* Bright banner grounds (names kept from the first theme) */
+  --color-aura-sand: #ffd23f;       /* sunshine yellow */
+  --color-aura-sage: #c4a3f7;       /* lavender purple */
+  --color-aura-blush: #f8b3cf;      /* candy pink */
+  --color-aura-peach: #fb9f5c;      /* tangerine */
+  --color-aura-cream: #ffd84d;      /* mango yellow */
+  --color-aura-mint: #d4e65a;       /* lime */
+  --color-aura-olive: #c9de6b;      /* pistachio */
+  --color-aura-apricot: #f9a45f;    /* apricot orange */
+  --color-aura-lavender: #e7a8ec;   /* orchid */
+  --color-aura-champagne: #ffcb3d;  /* marigold */
+
+  --animate-toast-in: toast-in 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+  --animate-bump: bump 0.4s ease-out;
+
+  @keyframes toast-in {
+    from { opacity: 0; transform: translateY(12px) scale(0.97); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes bump {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.35); }
+    100% { transform: scale(1); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 150px;
+}
+
+body {
+  background: var(--color-aura-canvas);
+  color: var(--color-aura-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbars on horizontal scrollers but keep them scrollable */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
